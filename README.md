@@ -1,7 +1,7 @@
 ### Hi there, I'm Sawan 👋
+I'm a Material Science Engineer and a programmer for fun.
 
-### Competitive Programming Stats
+🎓First year student at IIT(BHU) Varanasi
+## Links
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/Sawan_16?theme=light&font=Karma&ext=contest)
-
-![Codeforces Stats](https://codeforces-readme-stats.vercel.app/api/card?username=Sawan16)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/sawan-kumar-chaudhary-207b7042a?utm_source=share_via&utm_content=profile&utm_medium=member_android)
